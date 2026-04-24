@@ -1,0 +1,28 @@
+{
+  "name": "sqlcl-streamable-http-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Streamable HTTP proxy for Oracle SQLcl MCP.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "start:sqlcl": "SQLCL_COMMAND=/Users/teohhy/Downloads/Sqlcl/bin/sql node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "express": "^4.19.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.12",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
