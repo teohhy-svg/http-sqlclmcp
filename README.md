@@ -81,3 +81,4 @@ Use Streamable HTTP in clients that support it:
 - Each MCP session owns a separate SQLcl `-mcp` process.
 - SQLcl itself still uses your saved/named SQLcl connections and wallet configuration.
 - Keep the service bound to localhost unless you add authentication and network controls.
+# http-sqlclmcp
